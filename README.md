@@ -11,7 +11,7 @@ Algorithms covered so far:
 | Selection Sort | selection_sort |
 | Insertion Sort | insertion_sort |
 | Heap Sort | heap_sort |
-| Merge Sort | merge_sort |
+| Merge Sort | merge_sort | counting_sort
 
 # Usage:
 
