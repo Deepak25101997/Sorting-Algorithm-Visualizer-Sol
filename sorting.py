@@ -212,3 +212,27 @@ def quick_sort(nums):  # n^2
             _quick_sort(items, split_index + 1, high)
 
     _quick_sort(nums, 0, nums.get_len() - 1)
+
+
+#counting sort
+def counting_sort(nums):
+    
+    max = -100000000000000000000000
+    #finding the max value from the array
+    for ctr in range(nums.get_len() - 1):
+        if ctr > max:
+            max = ctr
+
+    max_val = max
+    m = max_val + 1
+    count = [0] * m                
+
+    for a in range(nums.get_len() - 1):
+    # count occurences
+        count[a] += 1             
+    i = 0
+    for a in range(m):            
+        for c in range(count[a]):  
+            nums.set(i, a)
+            i += 1
+    return nums
